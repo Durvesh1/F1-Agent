@@ -30,6 +30,6 @@ def setup_agents():
                                      fusion_strategy=fusion,
                                      reranker=reranker
                                      )
-    rag = RagAgent(llm_service)
+    # rag = RagAgent(llm_service)
 
-    return retriever_agent, rag, embedding_model
+    return retriever_agent #, rag, embedding_model

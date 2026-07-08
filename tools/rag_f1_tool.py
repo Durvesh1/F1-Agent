@@ -3,9 +3,8 @@ from langchain_core.tools import StructuredTool
 
 class RAGF1Tool:
 
-    def __init__(self, retriever_agent, rag_agent):
+    def __init__(self, retriever_agent):
         self.retriever = retriever_agent
-        self.rag = rag_agent
 
     @property
     def name(self):
@@ -23,9 +22,6 @@ class RAGF1Tool:
 
         docs = self.retriever.retrieve(query)
 
-        answer = self.rag.get_response(query, docs, history or [])
-
         return {
-            "answer": answer,
             "documents": docs
         }

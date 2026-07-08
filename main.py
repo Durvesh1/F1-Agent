@@ -5,9 +5,10 @@ from guardrails.input_guardrails.query_validator import QueryValidator
 from tools.factory import build_tools
 from tools.rag_f1_tool import RAGF1Tool
 
-retriever_agent, rag_agent, embedding_model = setup_agents()
+# retriever_agent, rag_agent, embedding_model = setup_agents()
+retriever_agent = setup_agents()
 
-rag_tool = RAGF1Tool(retriever_agent, rag_agent)
+rag_tool = RAGF1Tool(retriever_agent)
 
 tools = build_tools([
     rag_tool
