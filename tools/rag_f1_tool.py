@@ -1,26 +1,29 @@
-from tools.base_tool import BaseTool
+from langchain_core.tools import StructuredTool
 
 
-class RAGTool(BaseTool):
+class RAGF1Tool:
 
-    def __init__(self,retriever_agent,rag_agent):
-
+    def __init__(self, retriever_agent, rag_agent):
         self.retriever = retriever_agent
         self.rag = rag_agent
 
     @property
     def name(self):
-        return "rag"
+        return "f1_knowledge_base"
 
     @property
     def description(self):
-        return "Searches the internal F1 knowledge base and answers questions using retrieved documents."
+        return (
+            "Search the internal Formula 1 knowledge base to answer questions "
+            "about F1 regulations, races, teams, drivers, technical rules and "
+            "other Formula 1 related topics."
+        )
 
-    def execute(self,query: str,history: list | None = None):
+    def invoke(self, query: str, history: list | None = None):
 
         docs = self.retriever.retrieve(query)
 
-        answer = self.rag.get_response(query,docs,history or [])
+        answer = self.rag.get_response(query, docs, history or [])
 
         return {
             "answer": answer,

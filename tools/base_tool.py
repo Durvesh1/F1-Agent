@@ -1,28 +1,28 @@
 from abc import ABC, abstractmethod
-from typing import Any, Dict
+
+from langchain_core.tools import StructuredTool
 
 
 class BaseTool(ABC):
-    """
-    Base interface for all tools that can be used by an AI agent.
-    """
 
     @property
     @abstractmethod
-    def name(self) -> str:
+    def name(self):
         pass
 
     @property
     @abstractmethod
-    def description(self) -> str:
+    def description(self):
         pass
 
     @abstractmethod
-    def execute(self, **kwargs) -> Dict[str, Any]:
-        """
-        Executes the tool.
-
-        Returns:
-            Dict containing structured output.
-        """
+    def invoke(self, *args, **kwargs):
         pass
+
+    def to_langchain_tool(self):
+
+        return StructuredTool.from_function(
+            func=self.invoke,
+            name=self.name,
+            description=self.description
+        )

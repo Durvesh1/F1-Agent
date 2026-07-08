@@ -4,51 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="cbf0c3e6-03b5-47f3-a509-cbba25032259" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/F1-Agent.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/agents/rag_agent.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/agents/retriever_agent.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/agents_setup.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chunking_service/base_chunking_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chunking_service/data_to_chunks_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chunking_service/recursive_character_text_splitter.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chunking_service/semantic_chunking_text_splitter.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/f1-regulations.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data_loader.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data_vectorize.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/document_loaders/document_docx_loader.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/document_loaders/document_loader.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/document_loaders/document_pdf_loader.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/document_loaders/document_txt_loader.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/evaluation/eval_class.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/evaluation/eval_data_builder.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/evaluation/eval_dataset.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/evaluation/rag_evaluator.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/evaluation/retrieval_evaluator.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/evaluation/semantic_evaluator.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/guardrails/base_guardrail.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/guardrails/input_guardrails/prompt_injection_guard.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/guardrails/input_guardrails/query_normaliser.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/guardrails/input_guardrails/query_validator.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/guardrails/output_guardrails/hallucination_guardrail.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/llm_services/llm_ollama_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/llm_services/llm_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/retriever/base_retriever.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/retriever/fusion_rrf.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/retriever/reranker_bge.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/retriever/retrieved_document.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/retriever/retriever_bm25.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/retriever/retriever_similarity.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tools/base_tool.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tools/rag_f1_tool.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/vectors_service/base_vector_store.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/vectors_service/faiss_vector_store.py" afterDir="false" />
+    <list default="true" id="cbf0c3e6-03b5-47f3-a509-cbba25032259" name="Changes" comment="Initial Setup">
+      <change afterPath="$PROJECT_DIR$/tools/factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tools/schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tools/tools_registery.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/base_tool.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/base_tool.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/rag_f1_tool.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/rag_f1_tool.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -63,8 +26,25 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Durvesh1"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Durvesh1/F1-Agent.git",
+    "accountId": "e2bf9d96-4624-446c-b1a1-031f889b248c"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 4
 }]]></component>
@@ -79,7 +59,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "last_opened_file_path": "/Users/durvesh/home/work/Job/AI Venture/Sankey Solutions/AI Projects/Test Projects/AI Projects/AI Agents Project/F1-Agent"
   },
   "keyToStringList": {
@@ -108,6 +88,19 @@
       <option name="presentableId" value="Default" />
       <updated>1783347915663</updated>
     </task>
+    <task id="LOCAL-00001" summary="Initial Setup">
+      <option name="closed" value="true" />
+      <created>1783349964143</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1783349964143</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial Setup" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial Setup" />
   </component>
 </project>
