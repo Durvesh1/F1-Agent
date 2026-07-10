@@ -1,6 +1,7 @@
 from langchain_core.tools import StructuredTool
 
 from tools.base_tool import BaseTool
+from tools.tool_result import ToolResult
 
 
 class RAGF1Tool(BaseTool):
@@ -21,8 +22,24 @@ class RAGF1Tool(BaseTool):
 
     def invoke(self, query: str, history: list | None = None):
 
+        print("####### USING F1 RAG KNOWLEDGE BASE #######")
+
         docs = self.retriever.retrieve(query)
 
-        return {
-            "documents": docs
-        }
+        try:
+            return ToolResult(
+                success=True,
+                tool_name=self.name,
+                content=docs,
+                metadata={
+                    "num_chunks": len(docs)
+                }
+            )
+        except Exception as e:
+
+            return ToolResult(
+                success=False,
+                tool_name=self.name,
+                content=None,
+                error=str(e)
+            )

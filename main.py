@@ -6,19 +6,28 @@ from guardrails.input_guardrails.query_validator import QueryValidator
 from llm_services.llm_ollama_service import LLM_Ollama_Service
 from tools.factory import build_tools
 from tools.rag_f1_tool import RAGF1Tool
-from langchain_core.messages import HumanMessage
+from langchain_core.messages import HumanMessage, AIMessageChunk
 
+from tools.web_search_tool import WebSearchTool
+
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
+TAVILY_API_KEY = os.getenv("TAVILY_API_KEY")
 
 retriever_agent = setup_agents()
-
 rag_tool = RAGF1Tool(retriever_agent)
 
+web_tool = WebSearchTool(api_key=TAVILY_API_KEY)
+
 tools = build_tools([
-    rag_tool
+    rag_tool, web_tool
 ])
 
 
-llm_service = LLM_Ollama_Service(model="qwen3.5:9b", temperature=0)
+llm_service = LLM_Ollama_Service(model="qwen3.5:9b", temperature=0, disable_streaming=False)
 
 llm = llm_service.get_llm().bind_tools(tools)
 
@@ -38,11 +47,31 @@ while True:
 
     messages.append(HumanMessage(content=query))
 
+    # print("Agent: ", end="", flush=True)
+    #
+    # final_state = None
+    #
+    # for chunk, metadata in graph.stream(
+    #         {"messages": messages},
+    #         stream_mode="messages"
+    # ):
+    #
+    #     if isinstance(chunk, AIMessageChunk):
+    #         print(chunk.content, end="", flush=True)
+    #
+    # print()
+
     response = graph.invoke({
         "messages": messages
     })
 
     messages = response["messages"]
+
+    for i, msg in enumerate(messages):
+        print("=" * 80)
+        print(i)
+        print(type(msg))
+        print(msg)
 
     print(f"\nAgent: {messages[-1].content}\n")
 

@@ -4,14 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="cbf0c3e6-03b5-47f3-a509-cbba25032259" name="Changes" comment="update the existing RAG and remove the llm call in it">
-      <change afterPath="$PROJECT_DIR$/agent/graph.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/agent/node.py" afterDir="false" />
+    <list default="true" id="cbf0c3e6-03b5-47f3-a509-cbba25032259" name="Changes" comment="basic working version of the agent">
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tools/tool_result.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tools/web_search_tool.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/agent/state.py" beforeDir="false" afterPath="$PROJECT_DIR$/agent/state.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/agents_setup.py" beforeDir="false" afterPath="$PROJECT_DIR$/agents_setup.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agent/node.py" beforeDir="false" afterPath="$PROJECT_DIR$/agent/node.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/llm_services/llm_ollama_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/llm_services/llm_ollama_service.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tools/base_tool.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/base_tool.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tools/rag_f1_tool.py" beforeDir="false" afterPath="$PROJECT_DIR$/tools/rag_f1_tool.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -57,7 +60,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.main.executor": "Debug",
+    "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -114,22 +117,31 @@
       <option name="project" value="LOCAL" />
       <updated>1783517985603</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="basic working version of the agent">
+      <option name="closed" value="true" />
+      <created>1783673181728</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1783673181728</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial Setup" />
     <MESSAGE value="tools setup" />
     <MESSAGE value="update the existing RAG and remove the llm call in it" />
-    <option name="LAST_COMMIT_MESSAGE" value="update the existing RAG and remove the llm call in it" />
+    <MESSAGE value="basic working version of the agent" />
+    <option name="LAST_COMMIT_MESSAGE" value="basic working version of the agent" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/main.py</url>
-          <line>44</line>
-          <option name="timeStamp" value="2" />
+          <line>67</line>
+          <option name="timeStamp" value="3" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

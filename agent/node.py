@@ -69,6 +69,9 @@ Continue reasoning until you have enough information to answer confidently.
 
 
 def assistant(state, llm: Runnable):
+    print("\n========== ASSISTANT ==========")
+
+    print(state["messages"])
 
     messages = [
         SystemMessage(content=AGENT_SYSTEM_PROMPT),
