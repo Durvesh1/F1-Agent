@@ -4,3 +4,6 @@ langchain_community
 langchain_experimental
 sentence-transformers
 pydantic
+pypdf
+faiss-cpu
+rank_bm25

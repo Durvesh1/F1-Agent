@@ -1,9 +1,7 @@
-from agents.rag_agent import RagAgent
 from agents.retriever_agent import RetrieverAgent
 from chunking_service.data_to_chunks_service import data_to_chunks
 from chunking_service.recursive_character_text_splitter import RecursiveChunkingStrategy
 from data_loader import load_f1_data
-from llm_services.llm_ollama_service import LLM_Ollama_Service
 from data_vectorize import vectorize_data_from_chunks
 from retriever.fusion_rrf import RRFFusion
 from retriever.reranker_bge import BGEReranker
@@ -14,7 +12,6 @@ from langchain_ollama.embeddings import OllamaEmbeddings
 
 
 def setup_agents():
-    llm_service = LLM_Ollama_Service(model="llama3.2:1b", temperature=0)
 
     data = load_f1_data()
     embedding_model = OllamaEmbeddings(model="nomic-embed-text")
@@ -30,6 +27,5 @@ def setup_agents():
                                      fusion_strategy=fusion,
                                      reranker=reranker
                                      )
-    # rag = RagAgent(llm_service)
 
     return retriever_agent #, rag, embedding_model
